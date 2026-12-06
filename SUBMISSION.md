@@ -1,9 +1,9 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** [CHARU JAGGUKA]
-**Institution & Roll Identifier:** [VIT BHOPAL UNIVERSITY | 23BCE11698]
-**GitHub Repository Link:** [https://github.com/CH4RUU/yubi-challenge-bond-pricing]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** CHARU JAGGUKA
+**Institution & Roll Identifier:** VIT BHOPAL UNIVERSITY | 23BCE11698
+**GitHub Repository Link:** https://github.com/CH4RUU/yubi-challenge-bond-pricing
+**Target Commit Hash:** f6085af852a7701895d7ff5782956461024360d3 (code freeze; the submitted SHA is the later commit that only fills in this header)
 
 ## 1. Problem Definition
 Price bonds *deterministically* from market data and term-sheet conventions (day counts, stubs, EOM, business-day rules, step-ups, amortisation, calls), compute risk, and model how **demand responds to price** (elasticity) so an issuer can set a price/yield. Same inputs ⇒ bit-identical outputs; float noise never reaches the reference answer.
