@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** [FULL NAME]
-**Institution & Roll Identifier:** [COLLEGE | ROLL NO]
-**GitHub Repository Link:** [URL]
+**Candidate Name:** [CHARU JAGGUKA]
+**Institution & Roll Identifier:** [VIT BHOPAL UNIVERSITY | 23BCE11698]
+**GitHub Repository Link:** [https://github.com/CH4RUU/yubi-challenge-bond-pricing]
 **Target Commit Hash:** [SHA]
 
 ## 1. Problem Definition
