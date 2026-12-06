@@ -1,0 +1,29 @@
+{
+  "valuation_date": "2026-12-04",
+  "calendars": {"IN-SAMPLE": ["2026-12-25", "2027-01-26", "2027-08-15", "2027-10-02", "2027-12-25"]},
+  "bonds": [
+    {"bond_id": "GSEC-2036", "issue_date": "2026-06-15", "maturity_date": "2036-06-15", "coupon_rate": "0.0650",
+     "frequency": 2, "day_count": "ACT/ACT ICMA", "bdc": "FOLLOWING", "calendar": "IN-SAMPLE"},
+    {"bond_id": "CORP-AA-2031", "issue_date": "2024-08-31", "maturity_date": "2031-08-31", "coupon_rate": "0.0825",
+     "frequency": 2, "day_count": "30U/360", "bdc": "MODIFIED_FOLLOWING", "eom": true, "calendar": "IN-SAMPLE"},
+    {"bond_id": "ZCB-2029", "issue_date": "2024-03-28", "maturity_date": "2029-03-28", "coupon_rate": "0",
+     "frequency": 2, "day_count": "ACT/365F", "bdc": "FOLLOWING"},
+    {"bond_id": "STEPUP-2030", "issue_date": "2025-01-10", "maturity_date": "2030-01-10", "coupon_rate": "0.07",
+     "frequency": 4, "day_count": "ACT/360", "bdc": "MODIFIED_FOLLOWING",
+     "coupon_steps": [["2027-01-10", "0.08"], ["2028-07-10", "0.09"]]},
+    {"bond_id": "AMORT-2032", "issue_date": "2025-03-31", "maturity_date": "2032-03-31", "coupon_rate": "0.09",
+     "frequency": 1, "day_count": "ACT/ACT ISDA", "bdc": "MODIFIED_FOLLOWING",
+     "amortization": [["2029-03-31", "25"], ["2030-03-31", "25"], ["2031-03-31", "25"]]},
+    {"bond_id": "CALL-2034", "issue_date": "2024-08-15", "maturity_date": "2034-08-15", "coupon_rate": "0.0800",
+     "frequency": 2, "day_count": "30/360 BOND", "bdc": "FOLLOWING",
+     "call_schedule": [["2029-08-15", "103"], ["2030-08-15", "102"], ["2031-08-15", "101"]]},
+    {"bond_id": "LONGSTUB-2031", "issue_date": "2026-09-20", "maturity_date": "2031-06-30", "coupon_rate": "0.0725",
+     "frequency": 2, "day_count": "30E/360", "bdc": "MODIFIED_FOLLOWING", "eom": true, "stub": "LONG_FRONT"},
+    {"bond_id": "SHORTBACK-2030", "issue_date": "2025-05-15", "maturity_date": "2030-02-20", "coupon_rate": "0.0700",
+     "frequency": 2, "day_count": "ACT/ACT ICMA", "bdc": "FOLLOWING", "stub": "SHORT_BACK"},
+    {"bond_id": "MONTHLY-2028", "issue_date": "2025-12-15", "maturity_date": "2028-12-15", "coupon_rate": "0.0950",
+     "frequency": 12, "day_count": "30/360 BOND", "bdc": "FOLLOWING"},
+    {"bond_id": "LOWCPN-2027", "issue_date": "2022-02-28", "maturity_date": "2027-02-28", "coupon_rate": "0.0100",
+     "frequency": 2, "day_count": "ACT/365F", "bdc": "FOLLOWING", "eom": true}
+  ]
+}
